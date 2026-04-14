@@ -148,6 +148,15 @@ The agent will automatically use your new tool!
 - [Gemini CLI Architecture](https://github.com/google-gemini/gemini-cli/blob/main/docs/architecture.md)
 - [ReAct Pattern Paper](https://arxiv.org/abs/2210.03629)
 
+## Credits & Acknowledgments
+
+This repository is based on the original work by [yashv6655](https://github.com/yashv6655).
+
+- **Original repository**: [yashv6655/Simple-Claude-Code](https://github.com/yashv6655/Simple-Claude-Code)
+- **Article**: [Building Claude Code from Scratch: A Simple Journey into AI Agents](https://medium.com/@yashv6655/building-claude-code-from-scratch-a-simple-journey-into-ai-agents-2ca43eccad6e)
+
+Thank you for the clear explanation and the open-source code that made this learning project possible!
+
 ## License
 
 This is a learning project - use it however you want!
