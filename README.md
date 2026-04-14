@@ -54,6 +54,11 @@ pip install -r requirements.txt
 echo "ANTHROPIC_API_KEY=your_api_key_here" > .env
 ```
 
+Optionally, set a custom API base URL (e.g. for proxies or alternative endpoints):
+```bash
+echo "ANTHROPIC_BASE_URL=https://your-custom-endpoint.com" >> .env
+```
+
 ## Usage
 
 Run the agent:
@@ -93,7 +98,7 @@ Read-only operations (reading files) run automatically.
 
 ```
 .
-├── .env                 # API key (not in git)
+├── .env                 # API key and optional base URL (not in git)
 ├── .gitignore          # Git ignore rules
 ├── README.md           # This file
 ├── requirements.txt    # Python dependencies
@@ -119,7 +124,7 @@ This project has the **core concept** in ~300 lines of Python.
 
 ## Technical Details
 
-- **Model**: Claude 3.5 Sonnet (claude-3-5-sonnet-20241022)
+- **Model**: Claude Sonnet 4.6 (claude-sonnet-4-6)
 - **API**: Anthropic Messages API with tool use
 - **Max iterations**: 15 (prevents infinite loops)
 - **Tool timeout**: 30 seconds for shell commands
