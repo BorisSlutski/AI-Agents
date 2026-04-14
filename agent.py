@@ -16,9 +16,13 @@ from ui import (
 class CodingAgent:
     """Simple AI coding agent that can read, write, edit files and run shell commands."""
 
-    def __init__(self, api_key: str, model: str = "claude-sonnet-4-5"):
+    def __init__(self, api_key: str, model: str = "claude-sonnet-4-6"):
         """Initialize the agent with API key."""
-        self.client = Anthropic(api_key=api_key)
+        base_url = os.getenv("ANTHROPIC_BASE_URL")
+        if base_url:
+            self.client = Anthropic(api_key=api_key, base_url=base_url)
+        else:
+            self.client = Anthropic(api_key=api_key)
         self.model = model
         self.conversation_history: List[Dict[str, Any]] = []
 
